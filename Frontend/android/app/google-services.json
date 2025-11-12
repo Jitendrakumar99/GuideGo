@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "136462232940",
+    "project_id": "ecommerce-717ae",
+    "storage_bucket": "ecommerce-717ae.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:136462232940:android:b5724ee633192388785749",
+        "android_client_info": {
+          "package_name": "com.guideandgo.com"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "136462232940-7kf25le7cd71eeqgninkk9jhpr61al7d.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB-TvPOtboHvkpHbSVXqaB1DDZS16_NRAY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "136462232940-7kf25le7cd71eeqgninkk9jhpr61al7d.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
